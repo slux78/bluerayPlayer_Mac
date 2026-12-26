@@ -1,0 +1,31 @@
+# SwiftPM & Xcode
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+*.xcuserdata
+
+# Built macOS app bundle
+BlueRayPlayer.app/
+
+# macOS metadata
+.DS_Store
+._*
+
+# Secrets, keys, local subtitle/audio caches & media files
+.env
+.env.*
+KEYDB.cfg
+*.wav
+*.srt
+*.ass
+*.vtt
+*.smi
+*.bin
+*.iso
+*.mkv
+*.m2ts
+*.mp4
+*.mov

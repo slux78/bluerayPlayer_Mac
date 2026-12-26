@@ -1,0 +1,4 @@
+module CMediaBridge {
+    header "MediaBridge.h"
+    export *
+}
