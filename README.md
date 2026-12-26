@@ -51,12 +51,15 @@
 brew install libbluray libaacs ffmpeg whisper-cpp
 ```
 
-### 앱 번들(`.app`) 빌드 및 실행
+### 앱 번들(`.app`) 및 DMG 패키징 빌드
 
 ```bash
-chmod +x scripts/build_app.sh
+chmod +x scripts/build_app.sh scripts/build_dmg.sh
 ./scripts/build_app.sh
 open BlueRayPlayer.app
+
+# 배포용 .dmg 생성 (dist/BlueRayPlayer-0.0.1-macOS-arm64.dmg)
+APP_VERSION=0.0.1 ./scripts/build_dmg.sh
 ```
 
 개발 모드 실행:

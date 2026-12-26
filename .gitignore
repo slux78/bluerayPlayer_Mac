@@ -7,8 +7,10 @@ Package.resolved
 DerivedData/
 *.xcuserdata
 
-# Built macOS app bundle
+# Built macOS app bundle & release packages
 BlueRayPlayer.app/
+dist/
+*.dmg
 
 # macOS metadata
 .DS_Store
